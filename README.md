@@ -1,19 +1,17 @@
 # Senol Dogan
 
-Software developer in Oulu, Finland, working on web, mobile and backend systems since 2019. Third-year ICT student at Oulu University of Applied Sciences, graduating early in 2027.
+Software developer in Oulu, Finland. I have worked on web, mobile and backend systems since 2019, and in my own projects I write systems and network code in Rust and Go. Third-year ICT student at Oulu University of Applied Sciences, graduating early in 2027. Open to a software role or a traineeship in Finland.
 
-### What I'm working on
+### Selected work
 
-- **[Gistsmith](https://gistsmith.com)**: meeting notes for Mac and iPhone, with live transcript and translation.
-- **[LLM-Context-Manager](https://github.com/senoldogann/LLM-Context-Manager)**: a code graph in Rust for AI coding agents. It shows who calls a function and what a change could break. My bachelor's thesis project.
-- **[Dot](https://github.com/senoldogan-labs/Dot)**: an open-source AI agent for Mac that uses your apps, files and browser within written safety rules.
-- **[ComplyLane](https://www.complylane.com)**: a web app where compliance teams keep client obligations, owners and evidence in one place.
-- **[Ten iOS apps](https://apps.apple.com/developer/id1811382419)** on the App Store, including OmaLeima, a digital stamp card for Finnish student events.
+- **[Dot](https://github.com/senoldogan-labs/Dot)**: an open-source AI agent for macOS that uses your apps, files and browser within written safety rules. Python and Swift, close to 9,000 automated tests.
+- **[CCM](https://github.com/senoldogann/LLM-Context-Manager)**: a code graph in Rust for AI coding agents. It shows who calls a function and what a change could break. My bachelor's thesis project.
+- **[Freefall's network module](https://github.com/senoldogann/freefall/tree/main/tailnet)**: connects the Tailscale library to an iPhone packet tunnel. Go, called from Swift through a C interface.
 
 ### What I use most
 
-TypeScript, JavaScript, Python, Rust, React, Next.js, React Native, Node.js, PostgreSQL, Azure, Docker, GitHub Actions.
+Python, Rust, Go, TypeScript, Swift, React, Node.js, PostgreSQL, Linux, Docker, GitHub Actions. I started studying C and C++ in 2025.
 
 ### Elsewhere
 
-[senoldogan.dev](https://www.senoldogan.dev) · [CV](https://www.senoldogan.dev/SENOL-DOGAN-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/senoldogann) · [contact@senoldogan.dev](mailto:contact@senoldogan.dev)
+[CV](https://www.senoldogan.dev/SENOL-DOGAN-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/senoldogann) · [senoldogan.dev](https://www.senoldogan.dev) · [contact@senoldogan.dev](mailto:contact@senoldogan.dev)
