@@ -1,6 +1,6 @@
 # Senol Dogan
 
-Software developer in Oulu, Finland. I have worked on web, mobile and backend systems since 2019, and in my own projects I write systems and network code in Rust and Go. Third-year ICT student at Oulu University of Applied Sciences, graduating early in 2027. Open to a software role or a traineeship in Finland.
+Software developer in Oulu, Finland. I have worked on web, mobile and backend systems since 2019, and in my own projects I write systems and network code in Rust and Go. Third-year ICT student at Oulu University of Applied Sciences, on track to graduate ahead of schedule at the end of 2027. Open to a software role or a traineeship in Finland.
 
 ### Selected work
 
